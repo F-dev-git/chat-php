@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .chat-container {
+            border: 1px solid #ccc;
+            padding: 20px;
+            height: 300px;
+            overflow-y: scroll; /* Activer le défilement vertical */
+        }
+
+        .chat-message {
+            margin-bottom: 10px;
+            padding: 10px;
+            border: 1px solid #eee;
+            border-radius: 5px;
+        }
+
+        .chat-message-username {
+            font-weight: bold;
+        }
+
+        .chat-message-text {
+            margin-top: 5px;
+        }
+
+        .chat-form {
+            margin-top: 20px;
+        }
+
+        .chat-input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .chat-button {
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Chat <a href="chat_php.zip">ici</a></h1>
+
+   <div class="chat-container" id="chat-container">
+    <ul id="chat-messages"></ul>  </div>
+
+
+    <div class="chat-form">
+        <form action="chat.php" method="post" id="chat-form">
+        <input type="hidden" name="action" value="sendMessage">
+    <input type="text" name="user" autocomplete="user" placeholder="Mets ton nom">
+    <input autocomplete="off" type="text" name="message" class="chat-input" placeholder="Entrez votre message">
+    <button type="submit" class="chat-button">Envoyer</button>
+</form>
+
+    </div>
+    <script src="script.js"></script>
+
+</body>
+</html>
